@@ -1,0 +1,26 @@
+# Configuration for portfolio projects
+
+# Supported languages for generation
+locales:
+  - en
+  - fr
+
+# Your GitHub repositories to analyze
+repositories:
+  # Example 1: Full configuration
+  - owner: YourGitHubUsername
+    repo: your-awesome-project
+    featured: true
+    category: Web Development
+    role: Full-Stack Developer
+    image: /projects/your-awesome-project.png
+
+  # Example 2: Minimal configuration
+  - owner: YourGitHubUsername
+    repo: another-project
+    featured: false
+    category: Mobile Development
+    role: Frontend Developer
+    image: /projects/another-project.png
+
+  # Add more repositories as needed...

@@ -1,0 +1,54 @@
+# Environment
+.env
+*.pyc
+__pycache__/
+.DS_Store
+*.log
+
+# Output files (generated data)
+output/
+test-output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Conda
+.conda/
+
+# Testing
+.pytest_cache/
+tests/
+
+# Temporary/development files
+data/
+*.tmp
+.cache/
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/

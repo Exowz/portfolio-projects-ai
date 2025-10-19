@@ -1,0 +1,63 @@
+# Configuration for portfolio projects
+
+# Supported languages for generation
+locales:
+  - en
+  - fr
+
+# Your GitHub repositories to analyze
+repositories:
+  - owner: Exowz
+    repo: shiatsu-guyane
+    featured: true
+    category: Web Development
+    image: /projects/shiatsu-guyane.png
+
+  - owner: Exowz
+    repo: ascord-appwrite    # Change this to your actual repo name
+    featured: true
+    category: Web Development      # Or: Machine Learning, Mobile Development, etc.
+    role: Frontend Developer       # Or: Full-Stack, Backend, ML Engineer, etc.
+    image: /projects/project-2.png
+
+  - owner: Exowz
+    repo : B2javaECE
+    featured: true
+    category: Jave Development - School
+    role: Student 
+    image: /projects/B2javeECE.png
+
+  - owner: Exowz
+    repo: RIB
+    featured: true
+    category: Python Development
+    role: Student
+    image: /projects/RIB.png
+
+  - owner: Exowz
+    repo: DNA
+    featured: true
+    category: Python Development
+    role: Student
+    image: /projects/DNA.png
+
+  - owner: Exowz
+    repo: mots-fleches
+    featured: true
+    category: C Development
+    role: Student
+    image: /projects/mots-fleches.png
+
+  - owner: Exowz
+    repo: wine-cultivar-classification 
+    featured: true
+    category: Python Development
+    role: Student 
+    image: /projects/wine-cultivar-classification.png
+
+  - owner: Le-skal
+    repo: TripHackathon
+    featured: true
+    category: Web Development - AI Implementation
+    role: Student
+    image: /projects/TripHackathon.png
