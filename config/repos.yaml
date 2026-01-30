@@ -61,3 +61,45 @@ repositories:
     category: Web Development - AI Implementation
     role: Student
     image: /projects/TripHackathon.png
+
+  - owner: Exowz
+    repo: portfolio-projects-ai
+    featured: true
+    category: Python Development
+    role: Data Engineer
+    image: /projects/portfolio-projects-ai.png
+
+  - owner: Exowz
+    repo: Scraping
+    featured: true
+    category: Python Development
+    role: Student
+    image: /projects/Scraping.png
+
+  - owner: Le-skal
+    repo: Cancer
+    featured: true
+    category: Python Development - Machine Learning
+    role: Student
+    image: /projects/Cancer.png
+
+  - owner: Exowz
+    repo: reviewai-platform
+    featured: true
+    category: Full-Stack Development - AI Integration
+    role: Full-Stack Developer
+    image: /projects/reviewai-platform.png
+
+  - owner: Exowz
+    repo: purecontrol-ml-technical-test
+    featured: true
+    category: Machine Learning - Data Analysis - Technical Test
+    role: Test Candidate
+    image: /projects/purecontrol-ml-technical-test.png
+  
+  - owner: Exowz
+    repo: blue-gold-analytics
+    featured: true
+    category: Data Analysis - Visualization
+    role: Data Analyst
+    image: /projects/blue-gold-analytics.png

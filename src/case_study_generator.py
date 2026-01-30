@@ -17,7 +17,7 @@ load_dotenv()
 class CaseStudyGenerator:
     """Generates detailed case study format descriptions"""
     
-    def __init__(self, model_name: str = 'gemini-2.5-flash'):
+    def __init__(self, model_name: str = 'gemini-3.0-flash'):
         """Initialize with Gemini AI"""
         api_key = os.getenv('GOOGLE_API_KEY')
         if not api_key:

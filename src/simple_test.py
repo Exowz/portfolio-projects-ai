@@ -50,12 +50,10 @@ def test_gemini_api():
         # Configure Gemini
         genai.configure(api_key=api_key)
         
-        # Try Gemini 2.5 Flash first (faster, cheaper)
+        # Try Gemini 3.0 Pro
         model_names_to_try = [
-            'gemini-2.5-flash',
-            'gemini-2.5-pro',
-            'models/gemini-2.5-flash',
-            'models/gemini-2.5-pro'
+            'gemini-3.0-pro',
+            'models/gemini-3.0-pro'
         ]
         
         for model_name in model_names_to_try:
@@ -95,7 +93,7 @@ def main():
     if github_ok and gemini_ok:
         print("✅ All systems ready!")
         print("   You can proceed to build the generator.")
-        print("   Using: Google Gemini 2.5 Flash/Pro")
+        print("   Using: Google Gemini 3.0 Pro")
     else:
         print("❌ Some systems failed.")
         print("   Please check your .env file and API keys.")
